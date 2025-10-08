@@ -12,33 +12,32 @@ The following tree shows the key folders and files to help you quickly locate ex
 
 ```text
 azure-ai-agent/
-├─ 00_setup.ipynb                # 初始環境設定 Notebook / Environment setup guide
-├─ 01_ai-agent-basic.ipynb       # 基礎 Agent 範例 (Notebook)
-├─ 02_ai-agent-intermediate.py   # 中階功能範例 (Python)
-├─ 03_ai-agent-advanced.py       # 進階功能範例 (Python)
-├─ 04_ai-agent-mcp-basic.ipynb   # MCP 整合基礎 (Notebook)
-├─ 05_ai-agent-mcp-intermediate.py # MCP 整合中階 (Python) + --self-test
-├─ 06_ai-agent-mcp-advanced.py   # MCP 整合進階 (Python)
-├─ 11_azure-search-quickstart.ipynb # Azure AI Search 快速上手
-├─ 12_agent-search-function.ipynb   # Agent + Search 功能示例
+├─ 00_setup.ipynb                   # 初始環境設定
+├─ 01_ai-agent-basic.ipynb          # 基礎 Agent 範例 (Notebook)
+├─ 02_ai-agent-intermediate.py      # 中階 Agent 範例 (Python)
+├─ 03_ai-agent-advanced.py          # 進階 Agent 範例 (Python)
+├─ 04_ai-agent-mcp-basic.ipynb      # 基礎 Agent + MCP 範例 (Notebook)
+├─ 05_ai-agent-mcp-intermediate.py  # 中階 Agent + MCP 範例 (Python) 
+├─ 06_ai-agent-mcp-advanced.py      # 進階 Agent + MCP 範例 (Python)
+├─ 11_azure-search-quickstart.ipynb # Azure AI Search 教學
+├─ 12_agent-search-function.ipynb   # Agent + Azure AI Search 教學
 ├─ 13_rag-tutorial (option).ipynb   # RAG 教學 (可選)
-├─ data/                          # 範例資料 (PDF / DB / 等)
+├─ data/                            # 範例資料
 │  └─ 2021 NRA.pdf
-├─ files/                         # 共用程式 / 輔助工具 / 媒體
+├─ files/                           # 範例檔案
 │  ├─ sales_data.py
 │  ├─ stream_event_handler.py
 │  ├─ terminal_colors.py
 │  ├─ utilities.py
 │  ├─ database/
-│  │  ├─ contoso-sales.db         # SQLite 範例資料庫
+│  │  ├─ contoso-sales.db         # 範例資料庫 SQLite 
 │  │  └─ data-generator/          # 產生測試資料腳本
-│  └─ instructions/               # Agent 功能或工具說明
-├─ mcp-servers/                   # 自訂 MCP 伺服器程式 (mcp-server.py)
-├─ responsible-ai-agent/          # Responsible AI 專屬代理說明與知識文件
-├─ owasp-llm-advisor/             # OWASP LLM Advisor 代理資源
-├─ image/                         # README / Notebook 用示意圖
-├─ outputs/                       # 範例輸出 (e.g., pptx, xlsx)
-├─ .env                           # (未版本控) 你的環境變數設定檔
+│  └─ instructions/               # Agent Instructions
+├─ mcp-servers/                   # fastMCP (mcp-server.py)
+├─ responsible-ai-agent/          # Microsoft Responsible AI 知識文件
+├─ owasp-llm-advisor/             # OWASP Top 10 for LLM 知識文件
+├─ image/                         # 系統截圖
+├─ outputs/                       # 範例輸出
 ├─ requirements.txt               # pip 套件需求
 ├─ pyproject.toml                 # 專案設定 (uv / PEP 621)
 ├─ uv.lock                        # 依賴鎖定檔 (uv)
