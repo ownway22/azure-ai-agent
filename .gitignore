@@ -8,3 +8,6 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Environment / secrets (DO NOT COMMIT REAL KEYS)
+.env
